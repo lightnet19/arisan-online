@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+dist/
+.next/
+out/
+coverage/
+**/*.log
+uploads/
+!backend/uploads/.gitkeep
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+*.bat

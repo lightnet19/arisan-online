@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://arisandigital.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://arisandigital.com/login</loc><priority>0.5</priority></url>
+  <url><loc>https://arisandigital.com/register</loc><priority>0.5</priority></url>
+  <url><loc>https://arisandigital.com/dashboard</loc><priority>0.8</priority></url>
+  <url><loc>https://arisandigital.com/create-group</loc><priority>0.7</priority></url>
+  <url><loc>https://arisandigital.com/join-group</loc><priority>0.7</priority></url>
+  <url><loc>https://arisandigital.com/kyc</loc><priority>0.6</priority></url>
+  <url><loc>https://arisandigital.com/invoices</loc><priority>0.6</priority></url>
+  <url><loc>https://arisandigital.com/lottery-history</loc><priority>0.5</priority></url>
+  <url><loc>https://arisandigital.com/withdrawals</loc><priority>0.5</priority></url>
+  <url><loc>https://arisandigital.com/admin</loc><priority>0.3</priority></url>
+  <url><loc>https://arisandigital.com/admin/kyc</loc><priority>0.3</priority></url>
+  <url><loc>https://arisandigital.com/admin/withdrawals</loc><priority>0.3</priority></url>
+  <url><loc>https://arisandigital.com/admin/users</loc><priority>0.3</priority></url>
+  <url><loc>https://arisandigital.com/admin/audit-logs</loc><priority>0.2</priority></url>
+</urlset>
